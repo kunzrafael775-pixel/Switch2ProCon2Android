@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Switch 2 Pro Controller</string>
+    <string name="stick_values">Linker Stick: X %1$s · Y %2$s\nRechter Stick: X %3$s · Y %4$s</string>
+    <string name="button_pressed">Letzte Taste: %1$s</string>
+</resources>
