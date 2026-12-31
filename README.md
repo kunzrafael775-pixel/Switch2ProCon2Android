@@ -12,6 +12,8 @@ Handy zu koppeln und seine Tasten sowie Sticks zu testen.
 
 Die App sucht selbst nach Bluetooth-Geräten und stößt die Kopplung über Android
 an. Android kann dafür beim ersten Suchen nach Bluetooth-Berechtigungen fragen.
+In der Trefferliste erscheinen nur Geräte, deren Bluetooth-Name „Pro Controller“
+enthält; Android unterscheidet damit nicht unbedingt die Switch-Generation.
 Die App zeigt verbundene Gamecontroller an und liest Controller-Eingaben,
 solange sie geöffnet ist.
 

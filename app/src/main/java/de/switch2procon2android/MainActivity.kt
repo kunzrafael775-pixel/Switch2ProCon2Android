@@ -39,13 +39,15 @@ class MainActivity : Activity(), InputManager.InputDeviceListener {
             when (intent.action) {
                 BluetoothDevice.ACTION_FOUND -> {
                     val device = intent.bluetoothDevice() ?: return
+                    if (!isProController(device)) return
                     val address = deviceAddress(device) ?: return
                     foundDevices[address] = device
+                    scanStatus?.text = "Pro Controller gefunden. Tippe darauf, um ihn zu koppeln."
                     showFoundDevices()
                 }
                 BluetoothAdapter.ACTION_DISCOVERY_FINISHED -> {
                     scanStatus?.text = if (foundDevices.isEmpty()) {
-                        "Kein Bluetooth-Gerät gefunden. Prüfe den SYNC-Modus und versuche es erneut."
+                        "Kein „Pro Controller“ gefunden. Prüfe den SYNC-Modus und versuche es erneut."
                     } else {
                         "Suche beendet. Tippe auf einen Controller, um ihn zu koppeln."
                     }
@@ -355,6 +357,12 @@ class MainActivity : Activity(), InputManager.InputDeviceListener {
         device.address
     } catch (exception: SecurityException) {
         null
+    }
+
+    private fun isProController(device: BluetoothDevice): Boolean = try {
+        device.name?.contains("Pro Controller", ignoreCase = true) == true
+    } catch (exception: SecurityException) {
+        false
     }
 
     private fun Intent.bluetoothDevice(): BluetoothDevice? =
