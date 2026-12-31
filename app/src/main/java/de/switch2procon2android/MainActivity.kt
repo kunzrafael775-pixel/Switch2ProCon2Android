@@ -136,6 +136,7 @@ class MainActivity : Activity(), InputManager.InputDeviceListener {
 
     private fun refreshControllers() {
         val controllers = inputManager.inputDeviceIds
+            .toList()
             .mapNotNull { InputDevice.getDevice(it) }
             .filter { isControllerSource(it.sources) }
         if (controllers.isEmpty()) {
