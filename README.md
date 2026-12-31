@@ -5,13 +5,15 @@ Handy zu koppeln und seine Tasten sowie Sticks zu testen.
 
 ## App verwenden
 
-1. Öffne in der App die Bluetooth-Einstellungen von Android.
-2. Halte die SYNC-Taste am Controller gedrückt, bis die Status-LEDs laufen.
-3. Wähle den Controller in den Bluetooth-Einstellungen aus.
+1. Halte die SYNC-Taste am Controller gedrückt, bis die Status-LEDs laufen.
+2. Tippe in der App auf **Bluetooth-Controller suchen**.
+3. Erlaube der App den Bluetooth-Zugriff und wähle den Controller in der Trefferliste aus.
 4. Kehre zur App zurück und teste Tasten und Sticks.
 
-Die Bluetooth-Kopplung selbst läuft über Android. Die App zeigt verbundene
-Gamecontroller an und liest Controller-Eingaben, solange sie geöffnet ist.
+Die App sucht selbst nach Bluetooth-Geräten und stößt die Kopplung über Android
+an. Android kann dafür beim ersten Suchen nach Bluetooth-Berechtigungen fragen.
+Die App zeigt verbundene Gamecontroller an und liest Controller-Eingaben,
+solange sie geöffnet ist.
 
 ## APK erstellen
 
